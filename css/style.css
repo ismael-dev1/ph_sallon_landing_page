@@ -48,7 +48,7 @@ html {
     --global-golden: #C9A84C;
     --global-pure-white: #fff;
     --global-off-white: #F5F1E8;
-    --global-light-Gray: #D6D6D6;
+    --global-light-gray: #D6D6D6;
     --global-charcoal-gray: #1A1A1A;
     --global-black: #0B0B0B;
 
@@ -243,7 +243,11 @@ header {
     min-width: 24.4rem;
     min-height: 28.4rem;
 
+<<<<<<< HEAD
     color: var(--global-pure-white);
+=======
+    color: var(--global-off-white);
+>>>>>>> 2ebbc88b1263f4c6f8786e470634b40b9089e199
     font-weight: var(--font-weight-extrabold);
     font-size: 4rem;
 
@@ -251,15 +255,28 @@ header {
     line-height: 4.9rem;
 }
 
+<<<<<<< HEAD
+=======
+.key-words {
+    color: var(--global-golden);
+}
+
+>>>>>>> 2ebbc88b1263f4c6f8786e470634b40b9089e199
 .sub-head-line {
     min-width: 17.6rem;
     min-height: 7.9rem;
 
     margin-top: 2.1rem;
 
+<<<<<<< HEAD
     color: var(--global-pure-white);
     font-weight: var(--font-weight-regular);
     font-size: var(--default-font-size);
+=======
+    color: var(--global-off-white);
+    font-weight: var(--font-weight-regular);
+    font-size: 1.6rem;
+>>>>>>> 2ebbc88b1263f4c6f8786e470634b40b9089e199
 
     line-height: 2rem;
 }
@@ -279,6 +296,7 @@ header {
     align-items: center;
 
     text-decoration: none;
+<<<<<<< HEAD
     color: var(--global-black);
     font-weight: var(--font-weight-semibold);
     font-size: 1.8rem;
@@ -307,4 +325,10 @@ header {
     color: var(--global-pure-white);
     text-align: center;
 }
+=======
+    color: #000;
+    font-weight: var(--font-weight-semibold);
+    font-size: 1.8rem;
+}
+>>>>>>> 2ebbc88b1263f4c6f8786e470634b40b9089e199
 /* ========================================== */
