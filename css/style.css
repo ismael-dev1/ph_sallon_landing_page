@@ -259,12 +259,12 @@ header {
     width: var(--full-width);
     min-height: 56.2rem;
 
-    padding-top: 3.8rem;
+    padding-top: 3.8rem; 
     padding-left: 1.9rem;
 
     background-image: url(../assets/images/header_and_hero/hero_image_mobile.avif);
     background-repeat: no-repeat;
-    background-size: 100%;
+    background-size: 100% 56.2rem;
 }
 
 .head-line {
@@ -296,11 +296,12 @@ header {
     background-color: var(--global-golden);
     display: block;
 
-    width: 37rem;
+    min-width: 32rem;
     min-height: 5.6rem;
 
     border-radius: var(--cta-radius);
     margin-top: 2.1rem;
+    margin-right: 1.9rem;
 
     display: flex;
     justify-content: center;
@@ -322,12 +323,18 @@ header {
 .image-container {
     background-color: blue;
 
-    min-width: 26.2rem;
+    width: 26.2rem;
     height: auto;
+
+    margin-top: 2.6rem; 
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem; 
 }
 
 .image-container img {
-    width: 13rem;
+    width: calc((100% - 0.6rem) / 2);
     height: auto;
 }
 /* ========================================== */
