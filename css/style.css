@@ -61,6 +61,7 @@ html {
 
     /* -------- BORDER -------- */
     --cta-radius: 0.8rem;
+    --review-card-radius: 1.2rem;
 }
 /* ====================== */
 
@@ -95,7 +96,6 @@ body {
 }
 
 .heading {
-    padding-bottom: 0.7rem;
     border-bottom: 0.1rem solid var(--global-golden);
     margin-top: 4.2rem;
 
@@ -123,7 +123,17 @@ body {
     font-weight: var(--font-weight-semibold);
     font-size: 1.8rem;
 }
-/* ==========================================
+
+/* -------- SOCIAL PROOF -------- */
+.review-card {
+    background-color: var(--global-charcoal-gray);
+    min-width: 32.7rem;
+    min-height: 23rem;
+
+    border-radius: var(--review-card-radius);
+    margin-top: 2.7rem;
+}
+/* ========================================== */ 
 
 /* ========HEADER======== */
 header {
@@ -275,7 +285,6 @@ header {
 
 /* ========================================== */
 
-
 /* ========HERO SECTION======== */
 .hero_section {
     width: var(--full-width);
@@ -286,7 +295,7 @@ header {
 
     background-image: url(../assets/images/header_and_hero/hero_image_mobile.avif);
     background-repeat: no-repeat;
-    background-size: 100% 56.2rem;
+    background-size: 100% 56.2rem;  
 }
 
 .head-line {
@@ -323,15 +332,19 @@ header {
 }
 /* ========================================== */
 
+/* ========MODIFIERS======== */
+
 /* ========GALLERY======== */
 
 .gallery {
-    /* background-color: green; */
+    min-height: auto;
+}
+
+.gl-heading {
+    padding-bottom: 0.7rem;
 }
 
 .image-container {
-    /* background-color: blue; */
-
     width: 26.2rem;
     height: auto;
 
@@ -349,5 +362,14 @@ header {
 
 .gl-cta-link {
     margin-top: 1rem;
+}
+/* ========================================== */
+
+/* ========SOCIAL PROOF======== */
+.social-proof {
+    background-color: darkgreen;
+}
+.sp-heading {
+    padding-bottom: 1.1rem;
 }
 /* ========================================== */
