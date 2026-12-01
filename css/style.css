@@ -44,6 +44,9 @@ html {
     --font-weight-bold: 700;
     --font-weight-extrabold: 800;
 
+    /* Line height */
+    --lh-section-heading: 3.3rem;
+
     /* -------- COLORS -------- */ 
     --global-golden: #C9A84C;
     --global-pure-white: #fff;
@@ -99,6 +102,26 @@ body {
     font-size:var(--section-title-font-size);
     color: var(--global-pure-white);
     text-align: center;
+    line-height: var(--lh-section-heading);
+}
+
+/* -------- CTA BUTTON -------- */
+.cta-link {
+    background-color: var(--global-golden);
+    display: block;
+
+    min-width: 27.5rem;
+    min-height: 5.2rem;
+    border-radius: var(--cta-radius);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-decoration: none;
+    color: var(--global-black);
+    font-weight: var(--font-weight-semibold);
+    font-size: 1.8rem;
 }
 /* ==========================================
 
@@ -138,7 +161,6 @@ header {
     min-width: 100%;
     min-height: 5.4rem;
 }
-
 /* ========================================== */
 
 
@@ -293,35 +315,22 @@ header {
 }
 
 .hero-cta-link {
-    background-color: var(--global-golden);
-    display: block;
-
     min-width: 32rem;
     min-height: 5.6rem;
 
-    border-radius: var(--cta-radius);
     margin-top: 2.1rem;
     margin-right: 1.9rem;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    text-decoration: none;
-    color: var(--global-black);
-    font-weight: var(--font-weight-semibold);
-    font-size: 1.8rem;
 }
 /* ========================================== */
 
 /* ========GALLERY======== */
 
 .gallery {
-    background-color: green;
+    /* background-color: green; */
 }
 
 .image-container {
-    background-color: blue;
+    /* background-color: blue; */
 
     width: 26.2rem;
     height: auto;
@@ -336,5 +345,9 @@ header {
 .image-container img {
     width: calc((100% - 0.6rem) / 2);
     height: auto;
+}
+
+.gl-cta-link {
+    margin-top: 1rem;
 }
 /* ========================================== */
