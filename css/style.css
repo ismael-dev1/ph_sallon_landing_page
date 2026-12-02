@@ -1,6 +1,6 @@
 @font-face {
     font-family: 'Montserrat';
-    src: url(../assets/fonts/montserrat/variable/montserrat-latin-wght-normal.woff2) format('truetype')
+    src: url(../assets/fonts/montserrat/variable/montserrat-latin-wght-normal.woff2) format('woff2')
 }
 
 /* ========GLOBAL RESET======== */
@@ -58,10 +58,12 @@ html {
     /* -------- SPACING -------- */
     --full-width: 100%;
     --section-height: 100vh;
+    --rc-margin-top: 2.7rem;
 
     /* -------- BORDER -------- */
     --cta-radius: 0.8rem;
-    --review-card-radius: 1.2rem;
+    --rc-radius: 1.2rem;
+    --rc-border: 0.1rem solid var(--global-golden);
 }
 /* ====================== */
 
@@ -108,7 +110,6 @@ body {
 /* -------- CTA BUTTON -------- */
 .cta-link {
     background-color: var(--global-golden);
-    display: block;
 
     min-width: 27.5rem;
     min-height: 5.2rem;
@@ -127,11 +128,63 @@ body {
 /* -------- SOCIAL PROOF -------- */
 .review-card {
     background-color: var(--global-charcoal-gray);
+
     min-width: 32.7rem;
     min-height: 23rem;
 
-    border-radius: var(--review-card-radius);
-    margin-top: 2.7rem;
+    border: var(--rc-border);
+    border-radius: var(--rc-radius);
+    margin-top: var(--rc-margin-top);
+
+    display: flex;
+    /* current main-axis */
+    flex-direction: row;
+    /* main-axis */
+    justify-content: center;
+    /* cross-axis */
+    align-items: center;
+}
+
+.review-content {
+    background-color: rebeccapurple;
+    
+    width: 27.9rem;
+    height: 17.6rem;
+
+    border-left: var(--rc-border);
+
+    display: flex;
+}
+
+.profile-picture {
+    background-color: var(--global-pure-white);
+
+    width: 6.4rem;
+    height: 6.4rem;
+
+    border-radius: 4rem;
+    margin-left: 0.6rem;
+
+}
+
+.rc-text {
+    background-color: blue;
+    min-width: 20rem;
+    min-height: auto;
+
+    margin: 0 2.7rem 2.7rem  0;
+
+    
+}
+
+.person-name {
+    background-color: cadetblue;
+    color: var(--global-pure-white);
+}
+
+.review-text {
+    color: var(--global-off-white);
+    background-color: darkslategray;
 }
 /* ========================================== */ 
 
@@ -145,6 +198,9 @@ header {
     display: flex;
     justify-content: space-between;
     position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
 }
 
 .header_logo {
