@@ -437,8 +437,10 @@ header {
 }
 
 .gooogle-review-link {
-    color: var(--global-golden);
     margin-top: 1rem;
     margin-bottom: 1.1rem;
+
+    color: var(--global-golden);
+    font-size: var(--default-font-size);
 }
 /* ========================================== */
