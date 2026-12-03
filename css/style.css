@@ -24,11 +24,14 @@ html {
     Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
     
     /* Font size */
-    /* titles */
+    /* Heading */
     --section-title-font-size: 3rem;
     --review-author-font-size: 1.8rem;
-    --services-title-font-size: 1.8rem;
     --faq-title-font-size: 1.2rem;
+
+    /* Subheading */
+    --services-subheadind: 2rem;
+
     /* texts */
     --review-text-font-size: 1.2rem;
     --default-font-size: 1.6rem;
@@ -127,7 +130,7 @@ body {
 }
 
 /* -------- CARD -------- */
-.card {
+.card-style  {
     background-color: var(--global-charcoal-gray);
 
     min-width: 32.7rem;
@@ -139,7 +142,9 @@ body {
     border: var(--rc-border);
     border-radius: var(--rc-radius);
     margin-top: var(--rc-margin-top);
+}
 
+.card-layout-1 {
     display: flex;
     /* current main-axis */
     flex-direction: row;
@@ -148,6 +153,10 @@ body {
     /* cross-axis */
     align-items: center;
 }
+
+.border-bottom {
+    border-bottom: 0.1rem solid var(--global-golden);
+}
 /* ========================================== */ 
 
 /* ========HEADER======== */
@@ -155,7 +164,6 @@ header {
     background-color: var(--global-black);
     width: var(--full-width);
     height: auto;
-    border-bottom: 1px solid var(--global-golden);
 
     display: flex;
     justify-content: space-between;
@@ -450,8 +458,43 @@ header {
     background-color: green;
 }
 
+/* Heading */
 .services-heading {
     padding-bottom: 0.6rem; 
+}
+
+.services-subheading-container {
+    background-color: darkslategray;
+
+    width: 12.8rem;
+    height: 3.5rem;
+
+    margin-left: 1.9rem; 
+
+    display: flex; 
+}
+
+.services-subheading-container img {
+    width: 3.2rem;
+    height: 3.2rem;
+}
+
+.services-subheading-container h3 {
+    padding-left: 0.7rem; 
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    color: var(--global-pure-white);
+    font-size: var(--services-subheadind);
+}
+
+/* Services-options */
+.services-list {
+    background-color: darkslategray;
+    list-style: none;
+    color: var(--global-pure-white);
 }
 
 
