@@ -458,6 +458,12 @@ header {
     background-color: green;
 }
 
+.service-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
 /* Heading */
 .services-heading {
     padding-bottom: 0.6rem; 
@@ -493,9 +499,18 @@ header {
 /* Services-options */
 .services-list {
     background-color: darkslategray;
+
+    width: 28.3rem;
+    margin-top: 1.7rem;
+    margin-left: 1.9rem; 
+
     list-style: none;
     color: var(--global-pure-white);
 }
 
+.services-list li {
+    font-size: 1.6rem;
+    font-weight: var(--font-weight-bold);
+}
 
 /* ========================================== */
