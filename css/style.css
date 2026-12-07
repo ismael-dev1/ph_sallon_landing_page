@@ -558,3 +558,55 @@ header {
     width: 32.7rem;
 }
 /* ========================================== */
+
+/* ========SERVICES======== */
+.info {
+    background-image: url(../assets/images/gallery/barber_shop_interior_avif.avif); 
+    background-repeat: no-repeat;
+    background-size: 100% 56.2rem;
+}
+
+.info-text {
+    margin-left: 5.5rem; 
+
+    font-size: var(--default-font-size);
+    color: var(--global-light-gray);
+}
+
+.info .business-hours h3 {
+    font-size: 1.5rem; 
+}
+
+.solo-text {
+    display: block;
+
+    margin-top: 2.4rem;
+    margin-bottom: 2.4rem;
+    margin-left: 4rem;
+
+    color: var(--global-pure-white);
+    font-size: 2.7rem;
+    font-weight: var(--font-weight-bold);
+}
+
+.info-cta {
+    width: 23rem;
+    
+    margin: 0 auto;
+}
+
+.info .map {
+    width: 24.5rem;
+    height: 25.9rem;
+
+    border: 0.1rem solid var(--global-golden);
+    border-radius: 1.2rem;
+
+    margin-top: 2.4rem;
+    margin-left: 5.6rem; 
+}
+
+.info iframe {
+    filter: invert(100%) hue-rotate(180deg) brightness(95%) contrast(90%);
+}
+/* ========================================== */
