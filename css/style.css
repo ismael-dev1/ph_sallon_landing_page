@@ -537,7 +537,7 @@ header {
     /* current main-axis */
     flex-direction: row;
     /* cross-axis */
-   align-items: center; 
+    align-items: center;
 
     gap: 0.6rem;
 }
@@ -550,20 +550,21 @@ header {
     background-color: var(--global-golden);
 
     width: 12.8rem;
-    
+
     border: 0.1rem solid var(--global-golden);
     margin-left: 1.9rem;
 }
 
 .services a {
-    margin-top: 2.4rem; 
+    margin-top: 2.4rem;
     width: 32.7rem;
 }
+
 /* ========================================== */
 
 /* ========INFORMATION======== */
 .info {
-    background-image: url(../assets/images/gallery/barber_shop_interior_avif.avif); 
+    background-image: url(../assets/images/gallery/barber_shop_interior_avif.avif);
     background-repeat: no-repeat;
     background-size: 100% 56.2rem;
 
@@ -575,7 +576,7 @@ header {
 }
 
 .info-text {
-    margin-left: 5.6rem; 
+    margin-left: 5.6rem;
 
     font-size: var(--default-font-size);
     color: var(--global-light-gray);
@@ -590,7 +591,7 @@ header {
 }
 
 .info .business-hours h3 {
-    font-size: 1.5rem; 
+    font-size: 1.5rem;
 }
 
 .solo-text {
@@ -605,8 +606,8 @@ header {
 
 .info-cta {
     width: 23rem;
-    
-    margin-top: 2.4rem; 
+
+    margin-top: 2.4rem;
 }
 
 .info .map {
@@ -624,6 +625,7 @@ header {
 
     z-index: 1;
 }
+
 /* ========================================== */
 
 /* ========FAQ======== */
@@ -634,10 +636,72 @@ header {
 .faq hr {
     width: 20rem;
 
-    margin-top: 0.6rem; 
+    margin-top: 0.6rem;
 }
 
 .faq .faq-item {
+    width: 32.7rem;
+    height: auto; 
+
+    padding: 0.7rem 0 0.8rem 1.1rem;
+    margin-top: 1rem; 
+
     color: var(--global-pure-white);
+
+    display: flex;
+    flex-direction: column;
+}
+
+.faq .faq-item-1 {
+    margin-top: 2.7rem; 
+}
+
+.faq summary {
+    width: 100%;
+    height: auto;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    list-style: none;
+
+    font-size: var(--faq-title-font-size);
+    font-weight: var(--font-weight-bold);
+}
+
+.faq summary::after {
+    display: block;
+    content: "";
+
+    width: 1.5rem;
+    height: 1.5rem;
+
+    margin-right: 1.2rem;
+    
+    background: url("../assets/images/icons/svg/white_plus.svg") no-repeat center / contain;
+}
+
+.faq details[open] summary::after {
+    display: block;
+    content: "";
+
+    width: 1.5rem;
+    height: 1.5rem;
+    
+    background: url("../assets/images/icons/svg/white_minus.svg") no-repeat center / contain;
+}
+
+.faq p {
+    margin-top: 1rem;
+
+    color: #D6D6D6;
+    font-size: 1rem;
+    font-weight: var(--font-weight-regular);
+
+}
+.faq-cta {
+    margin-top: 1rem; 
+    margin-right: 1.2rem;
 }
 /* ========================================== */
